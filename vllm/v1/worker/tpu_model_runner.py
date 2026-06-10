@@ -1552,7 +1552,7 @@ class TPUModelRunner(LoRAModelRunnerMixin, KVConnectorModelRunnerMixin):
             xm.wait_device_ops()
             end = time.perf_counter()
             logger.info(
-                "Multimodal %s Encoder compilation finished in in %.2f [secs].",
+                "Multimodal %s Encoder compilation finished in %.2f [secs].",
                 mode,
                 end - start,
             )

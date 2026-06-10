@@ -178,7 +178,7 @@ class OpenCVVideoBackend(VideoLoader):
             cap, frame_idx_set, num_frames_to_sample, max(frame_idx)
         )
 
-        # Use transformers transformers.video_utils.VideoMetadata format
+        # Use transformers.video_utils.VideoMetadata format
         # NOTE(Isotr0py): For models like Qwen3-VL/GLM4.5V, this metadata
         # can cause incorrect timestamp calculation without num_frames=-1.
         metadata = {
@@ -254,7 +254,7 @@ class OpenCVDynamicVideoBackend(OpenCVVideoBackend):
             total_frames_num - 1,
         )
 
-        # Use transformers transformers.video_utils.VideoMetadata format
+        # Use transformers.video_utils.VideoMetadata format
         metadata = {
             "total_num_frames": total_frames_num,
             "fps": original_fps,

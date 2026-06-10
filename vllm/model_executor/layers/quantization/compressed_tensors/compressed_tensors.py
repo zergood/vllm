@@ -262,7 +262,7 @@ class CompressedTensorsConfig(QuantizationConfig):
                 if act_quant_format or input_activations:
                     # The only case where we have activation quant supported
                     # but no input_activations provided in the config
-                    # should be w8a16fp8 w8a16fp8 can also run for cases where
+                    # should be w8a16fp8. w8a16fp8 can also run for cases where
                     # there is an input_quant but it is ignored
                     if not input_activations:
                         assert (
